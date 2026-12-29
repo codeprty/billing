@@ -1,4 +1,4 @@
-package com.example.grocery.external_library;
+package com.example.billing.externallibrary;
 
 // Processes payments using Google Pay.
 public class GooglePayProcessor implements PaymentProcessor {

@@ -1,8 +1,9 @@
-package com.example.grocery.service;
+package com.example.billing.service;
 
 import org.springframework.stereotype.Service;
-import com.example.grocery.external_library.PaymentProcessor;
-import com.example.grocery.external_library.PaymentProcessorFactory;
+
+import com.example.billing.externallibrary.PaymentProcessor;
+import com.example.billing.externallibrary.PaymentProcessorFactory;
 
 // Marks this class as a service component for handling payments.
 @Service
@@ -16,7 +17,7 @@ public class BillingService {
         this.paymentProcessorFactory = paymentProcessorFactory;
     }
 
-    // Processes a peyment using the specified payment mode.
+    // Processes a payment using the specified payment mode.
     public boolean completePayment(String paymentMode) {
         PaymentProcessor processor = paymentProcessorFactory.getPaymentProcessor(paymentMode);
         if (processor == null) {

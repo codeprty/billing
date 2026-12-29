@@ -1,4 +1,4 @@
-package com.example.grocery.external_library;
+package com.example.billing.externallibrary;
 
 // Defines a contract for payment processing implementations.
 public interface PaymentProcessor {

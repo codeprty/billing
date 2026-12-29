@@ -1,7 +1,9 @@
-package com.example.grocery.controller;
+package com.example.billing.controller;
 
 import org.springframework.web.bind.annotation.*;
-import com.example.grocery.service.BillingService;
+
+import com.example.billing.service.BillingService;
+
 import org.springframework.http.ResponseEntity;
 
 //Marks this class as a REST controller and maps requests to "/api/billing".
